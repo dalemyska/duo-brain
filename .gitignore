@@ -1,0 +1,12 @@
+brain.db
+brain.db-shm
+brain.db-wal
+eval_fixtures.json
+memory-seed.md
+paste-pack/
+profiles/
+batches/
+*.bak-*
+__pycache__/
+*.pyc
+.DS_Store
